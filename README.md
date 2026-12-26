@@ -2,6 +2,8 @@
 
 **Make a Wish. Find Your Dish.**
 
+ **Live Demo:** [🧞 Launch Twiggy Genie](https://twiggy-genie-kkzm.onrender.com)
+
 Tell Genie what you're craving in your own words. It finds real dishes near you, keeps to your diet and allergies, remembers what you love, and orders only after you say yes.
 
 ![Twiggy Genie homepage](docs/home-new.jpg)
