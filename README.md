@@ -4,7 +4,7 @@
 
 Tell Genie what you're craving in your own words. It finds real dishes near you, keeps to your diet and allergies, remembers what you love, and orders only after you say yes.
 
-![Twiggy Genie homepage](docs/home.jpg)
+![Twiggy Genie homepage](docs/home-new.jpg)
 
 ## Run it
 
